@@ -1,4 +1,5 @@
-Phase 1:
+# Phase 1:
+## Modules
 1. Candidate - CRUD - Completed
 2. Candidate - Education - CRUD - Completed
 3. Candidate - Employment - CRUD - Completed
@@ -6,5 +7,5 @@ Phase 1:
 5. Job Candidate - CRUD Completed
 6. Interview-Scheduling - In Progress
 
-Phase 2:
+# Phase 2:
 HATEOAS
