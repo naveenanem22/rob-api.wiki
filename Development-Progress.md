@@ -5,7 +5,7 @@
 3. Candidate - Employment - CRUD - Completed
 4. Job Postings - CRUD Completed
 5. Job Candidate - CRUD Completed
-6. Interview-Scheduling - In Progress
+6. Interview-Scheduling - Completed
 
 # Phase 2:
 ## Enhancements:
