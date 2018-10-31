@@ -8,4 +8,5 @@
 6. Interview-Scheduling - In Progress
 
 # Phase 2:
+## Enhancements:
 HATEOAS
